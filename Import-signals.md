@@ -21,3 +21,4 @@ This applies to Biosemi BDF, ASALAB CNT, Deltamed Coherence, EDF, MEGA EEG, SET,
 
 1. Select the corresponding Import function in **File > Import**
 ![import_biosemi](import_biosemi.png)
+**Select files** Select the files you want to import.
