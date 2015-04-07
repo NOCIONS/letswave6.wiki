@@ -1,3 +1,6 @@
+**User interface**
++ [Main user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface)
+
 **File** 
 + [Import signals](https://github.com/NOCIONS/letswave6/wiki/Import-signals)
 + [Export signals](https://github.com/NOCIONS/letswave6/wiki/Export-signals)
