@@ -29,3 +29,18 @@ This applies to Biosemi BDF, ASALAB CNT, Deltamed Coherence, EDF, MEGA EEG, SET,
 
 * For **MEGA EEG (Neurone software)**. Select the **folder** containing the MEGA dataset. Note that you can only import one dataset at a time. The **Session number** is used to define the number of the session to import.
 
+***
+
+### Import datasets created using Letswave 5
+
+1. Select the corresponding Import function in **File > Import > Import Letswave5**
+![import_LW5](import_LW5.png)
+**Select files.** Select the files you want to import.
+
+***
+
+### Import datasets created using Letswave 4
+
+1. Select the corresponding Import function in **File > Import > Import Letswave 4**
+![import_LW4](import_LW4.png)
+**Select files.** Select the files you want to import. Note that these files must have been generated using the **Export as structured MAT file** in Letswave 4.
