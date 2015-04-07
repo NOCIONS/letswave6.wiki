@@ -3,7 +3,7 @@
 * [Edit electrode labels](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#edit-electrode-labels). Edit electrode labels.
 * [Compute spline head model](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#compute-spline-head-model). Compute a 3D spline head model used to display 3D scalp maps.
 * [Interpolate channel using neighbouring electrodes](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#interpolate-channel-using-the-signals-from-neighbouring-channels). If the signal collected at a given electrode is contaminated by artefacts, this function can be used to reconstruct the signal measured at that electrode using the average of the signals measured at neighbouring electrodes.
-* [Flip electrodes left/right]. Flip the signals measured at symmetric electrode locations. Signals recorded from electrodes located over the left/right hemisphere will be swapped with the signals recorded over the right/left hemisphere. This requires International 10/20 electrode labels.
+* [Flip electrodes left/right](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#flip-electrodes-leftright). Flip the signals measured at symmetric electrode locations. Signals recorded from electrodes located over the left/right hemisphere will be swapped with the signals recorded over the right/left hemisphere. This requires International 10/20 electrode labels.
 
 ***
 
