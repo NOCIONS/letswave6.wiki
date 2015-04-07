@@ -1,8 +1,8 @@
 * [Edit electrode coordinates](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#edit-electrode-coordinates). Edit electrode coordinates used to display scalp maps.
-* [Edit electrode information]. View and edit electrode information fields.
-* [Edit electrode labels]. Edit electrode labels.
-* [Compute spline head model]. Compute a 3D spline head model used to display 3D scalp maps.
-* [Interpolate channel using neighbouring electrodes]. If the signal collected at a given electrode is contaminated by artefacts, this function can be used to reconstruct the signal measured at that electrode using the average of the signals measured at neighbouring electrodes.
+* [Edit electrode information](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#edit-electrode-coordinates). View and edit electrode information fields.
+* [Edit electrode labels](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#edit-electrode-labels). Edit electrode labels.
+* [Compute spline head model](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#compute-spline-head-model). Compute a 3D spline head model used to display 3D scalp maps.
+* [Interpolate channel using neighbouring electrodes](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#interpolate-channel-using-the-signals-from-neighbouring-channels). If the signal collected at a given electrode is contaminated by artefacts, this function can be used to reconstruct the signal measured at that electrode using the average of the signals measured at neighbouring electrodes.
 * [Flip electrodes left/right]. Flip the signals measured at symmetric electrode locations. Signals recorded from electrodes located over the left/right hemisphere will be swapped with the signals recorded over the right/left hemisphere. This requires International 10/20 electrode labels.
 
 ***
@@ -55,4 +55,3 @@ This function is used to interpolate the signal collected at a given electrode l
 * **Channel to interpolate.** The channel that must be interpolated (i.e. whose data must be replaced by the average of the data recorded from neighbouring electrodes).
 * **Channels for interpolation.** The channels that must be used to reconstruct the signal at the channel to interpolate. Usually, it is suggested to use the average of the signals measured from three surrounding electrodes.
 * **Find closest electrodes.** If your dataset has channel coordinates, this function will automatically select the electrodes most closely located in space to the location of the channel to interpolate. The number of electrodes to select is defined by Number of electrodes. 
-
