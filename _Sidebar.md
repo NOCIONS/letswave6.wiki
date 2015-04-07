@@ -1,5 +1,4 @@
-File
-* Import signals
+File - Import signals
 + Import BIOSEMI BDF
 + Import ASALAB CNT
 + Import Deltamed Coherence
