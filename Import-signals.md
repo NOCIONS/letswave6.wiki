@@ -10,9 +10,10 @@ Letswave 6 is able to import the following data formats :
 * [Brainvision VHDR files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
 
 In addition, Letswave 6 is able to import : 
-* data stored as ASCII text files
-* data stored as a Matlab MAT variable
-* data created using previous versions of Letswave (4,5)
+* [data stored as ASCII text files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-data-from-an-ascii-text-file)
+* [data stored as a Matlab MAT variable](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-data-from-the-matlab-workspace)
+* [data created using previous versions of Letswave](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-datasets-created-using-letswave-5)
+
 
 ***
 
