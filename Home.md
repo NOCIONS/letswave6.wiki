@@ -1,6 +1,6 @@
 ## Installation
 + [Hardware and software requirements](https://github.com/NOCIONS/letswave6/wiki/Hardware-and-software-requirements). Letswave can be used on any Windows, Mac or Linux computer running Matlab 2012 or later.
-+ Downloading and setting up the toolbox. The latest version of Letswave can be downloaded as an Archive from the NOCIONS Github repository.
++ [Downloading and setting up the toolbox](https://github.com/NOCIONS/letswave6/wiki/Download-and-setup). The latest version of Letswave can be downloaded as an Archive from the NOCIONS Github repository.
 + Updating the toolbox.
 + Configuring the toolbox.
 
