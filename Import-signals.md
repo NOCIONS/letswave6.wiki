@@ -1,4 +1,4 @@
-# Supported file formats
+## Supported file formats
 Letswave 6 is able to import the following data formats : 
 * Biosemi BDF
 * ASALAB CNT files (ANT)
