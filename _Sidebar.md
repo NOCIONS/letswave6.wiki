@@ -7,6 +7,10 @@ File - Import signals
 + Import EEGLAB SET
 + Import Micromed TRC
 + Import Brainvision VHDR
++ Import ASCII
++ Import from Matlab workspace
++ Import Letswave 4/5
 
-Edit
-Events
+File - Export signals
++ Export MAT
++ Export ASCII
