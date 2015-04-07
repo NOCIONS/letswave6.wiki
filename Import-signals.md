@@ -13,3 +13,6 @@ In addition, Letswave 6 is able to import :
 * data stored as ASCII text files
 * data stored as a Matlab MAT variable
 * data created using previous versions of Letswave (4,5)
+
+### Import original datasets
+This applies to Biosemi BDF, ASALAB CNT, Deltamed Coherence, EDF, MEGA EEG, SET, TRC and VHDR files.
