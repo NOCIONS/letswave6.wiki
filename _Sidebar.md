@@ -7,5 +7,6 @@ File - Import signals
 + Import EEGLAB SET
 + Import Micromed TRC
 + Import Brainvision VHDR
+
 Edit
 Events
