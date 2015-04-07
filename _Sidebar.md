@@ -1,3 +1,4 @@
++ [Home](https://github.com/NOCIONS/letswave6/wiki)
 **User interface**
 + [Main user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface)
 
