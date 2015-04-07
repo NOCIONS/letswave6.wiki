@@ -1,5 +1,5 @@
 ## Installation
-+ Hardware and software requirements. The Letswave graphical user interface is launched by typing ‘letswave’ in the Matlab command prompt.
++ [Hardware and software requirements](https://github.com/NOCIONS/letswave6/wiki/Hardware-and-software-requirements). Letswave can be used on any Windows, Mac or Linux computer running Matlab 2012 or later.
 + Downloading and setting up the toolbox.
 + Updating the toolbox.
 + Configuring the toolbox.
