@@ -44,3 +44,22 @@ This applies to Biosemi BDF, ASALAB CNT, Deltamed Coherence, EDF, MEGA EEG, SET,
 1. Select the corresponding Import function in **File > Import > Import Letswave 4**
 ![import_LW4](import_LW4.png)
 **Select files.** Select the files you want to import. Note that these files must have been generated using the **Export as structured MAT file** in Letswave 4.
+
+***
+
+### Import data from the Matlab workspace
+1. Select the Import from Matlab workspace function in **File > Import**. This function can be used to import data stored as a matrix in the Matlab workspace. The matrix can have up to four dimensions (epochs, channels, X and Y dimensions). Continuous EEG datasets will have two dimensions (channels, X). Epoched EEG datasets will have three dimensions (epochs, channels, X). Single-trial time-frequency maps would probably be stored using four dimensions (epochs, channels, X and Y).
+
+![import_MAT](import_MAT.png)
+
+In this example, we import a workspace variable containing epoched EEG data with 10 epochs, 19 channels, and 1500 samples per epoch. Each epoch extends from -0.5 seconds to +1.0 seconds. Sampling rate is 1000 Hz. The matrix has three dimensions: epochs (10), channels (19) and X (1500). Its size is 10x19x1500.
+
+* Select the workspace variable to import. Here, the variable to import is **ans**.
+* **Refresh** to scan the content of the workspace and refreshes the list of workspace variables.
+* **Load MAT file in workspace** to load a MAT file in the Matlab workspace.
+* Define the **matrix structure**  (i.e. how the data is organised in the matrix). In our example, the variable has three dimensions. Epochs are stored in the first dimension. Channels are stored in the second dimension. Time is stored in the third dimension (X).
+* **Unit** defines the unit of the data stored in the variable.
+* **X Start** defines the position of the first sample in each epoch along the X dimension. In our example, the first sample of each epoch corresponds to the signal measured at latency X=-0.5 s.
+* **X Step** defines the interval between two consecutive samples along the X dimension. In our example, sampling rate is 1000 Hz, so X Step is 1/1000 = 0.001 s.
+* **X Unit** defines the unit of the X dimension. In our example : X Unit = time.
+* **Y Start**, **YStep**, **Y Unit** define the Y dimension if relevant.
