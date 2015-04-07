@@ -1,5 +1,6 @@
 The Letswave main user interface is launched by typing ‘letswave’ in the Matlab command prompt.
 
+![letswave_gui](letswave_gui.png)
 
 * The Datasets listbox lists all the datasets found in the current folder, sorted by alphabetical order. To apply a function to a given dataset, simply select one or more dataset(s) from that listbox, and choose the function using the dropdown title menus.
 * When running a function, information regarding the process is provided in the lower text box. In addition, the upper-right Ready/Busy label provides informs whether the function is still busy processing the data, or whether it has finished.
