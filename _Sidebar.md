@@ -4,7 +4,7 @@
 + [File management](https://github.com/NOCIONS/letswave6/wiki/File-management)
 
 **Edit**
-+ Electrodes
++ [Electrodes](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information)
 + Tags
 + Epoch data
 + Properties
