@@ -55,3 +55,12 @@ This function is used to interpolate the signal collected at a given electrode l
 * **Channel to interpolate.** The channel that must be interpolated (i.e. whose data must be replaced by the average of the data recorded from neighbouring electrodes).
 * **Channels for interpolation.** The channels that must be used to reconstruct the signal at the channel to interpolate. Usually, it is suggested to use the average of the signals measured from three surrounding electrodes.
 * **Find closest electrodes.** If your dataset has channel coordinates, this function will automatically select the electrodes most closely located in space to the location of the channel to interpolate. The number of electrodes to select is defined by Number of electrodes. 
+
+### Flip electrodes (left/right)
+Flip the signals measured at symmetric electrode locations. Signals recorded from electrodes located over the left/right hemisphere will be swapped with the signals recorded over the right/left hemisphere. This requires International 10/20 electrode labels.
+
+![flip_channels](flip_channels.png)
+
+* **Old.** The original electrode label.
+* **New.** The data contained at the original electrode label will be replaced with the data contained at the new electrode label. For example, the data recorded at channel TP8 will be replaced with the data recorded at channel TP7 (line 3), and vice-versa (line 4).
+* **Auto flip.** Based on the International 10/20 electrode labels, automatically flip all lateral electrodes.
