@@ -49,7 +49,6 @@ This applies to Biosemi BDF, ASALAB CNT, Deltamed Coherence, EDF, MEGA EEG, SET,
 
 ### Import data from the Matlab workspace
 1. Select the Import from Matlab workspace function in **File > Import**. This function can be used to import data stored as a matrix in the Matlab workspace. The matrix can have up to four dimensions (epochs, channels, X and Y dimensions). Continuous EEG datasets will have two dimensions (channels, X). Epoched EEG datasets will have three dimensions (epochs, channels, X). Single-trial time-frequency maps would probably be stored using four dimensions (epochs, channels, X and Y).
-
 ![import_MAT](import_MAT.png)
 
 In this example, we import a workspace variable containing epoched EEG data with 10 epochs, 19 channels, and 1500 samples per epoch. Each epoch extends from -0.5 seconds to +1.0 seconds. Sampling rate is 1000 Hz. The matrix has three dimensions: epochs (10), channels (19) and X (1500). Its size is 10x19x1500.
