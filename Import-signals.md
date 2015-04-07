@@ -20,3 +20,4 @@ In addition, Letswave 6 is able to import :
 This applies to Biosemi BDF, ASALAB CNT, Deltamed Coherence, EDF, MEGA EEG, SET, TRC and VHDR files.
 
 1. Select the corresponding Import function in **File > Import**
+![import_biosemi](import_biosemi.png)
