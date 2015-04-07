@@ -1,7 +1,7 @@
 ### Supported file formats
 Letswave 6 is able to export to the following two data formats : 
-* [Matlab MAT files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
-* [ASCII text files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [Matlab MAT files](https://github.com/NOCIONS/letswave6/wiki/Export-signals#export-datasets-to-a-matlab-mat-file)
+* [ASCII text files](https://github.com/NOCIONS/letswave6/wiki/Export-signals#export-dataset-as-an-ascii-text-file)
 
 ***
 
