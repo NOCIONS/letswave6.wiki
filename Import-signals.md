@@ -1,13 +1,13 @@
 ### Supported file formats
 Letswave 6 is able to import the following data formats : 
-* Biosemi BDF
-* ASALAB CNT files (ANT)
-* Deltamed Coherence
-* European Data Format (EDF, EDF+)
-* MEGA EEG
-* EEGLAB SET files
-* Micromed TRC files
-* Brainvision VHDR files
+* [Biosemi BDF](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [ASALAB CNT files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [Deltamed Coherence](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [European Data Format (EDF, EDF+)](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [Mega EEG (Neurone)](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [EEGLAB SET files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [Micromed TRC files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
+* [Brainvision VHDR files](https://github.com/NOCIONS/letswave6/wiki/Import-signals#import-original-datasets)
 
 In addition, Letswave 6 is able to import : 
 * data stored as ASCII text files
