@@ -1,9 +1,9 @@
-File 
+**File** 
 + Import signals
 + Export signals
 + File management
 
-Edit
+**Edit**
 + Electrodes
 + Tags
 + Epoch data
