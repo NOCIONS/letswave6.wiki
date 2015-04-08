@@ -1,6 +1,6 @@
 Two types of filters are implemented in Letswave : 
-+ [Butterworth filters] (bandpass, low pass, high pass, notch)
-+ FFT filters (bandpass, low pass, high pass, notch)
++ [Butterworth filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters#butterworth-filter) (bandpass, low pass, high pass, notch)
++ [FFT filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters#fft-filter) (bandpass, low pass, high pass, notch). See also the specific [FFT notch filter](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters#fft-notch-filter) which can be used to apply a notch filter at a given frequency and its harmonics.
 
 ***
 
