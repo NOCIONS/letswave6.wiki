@@ -49,3 +49,15 @@ This function is used to segment continuous data. It is specifically designed to
 * **Number of cycles to skip after train onset.** In some experiments, it is interesting to discard the signal recorded during the first cycles of the stimulation train, such as to avoid a contribution of activity related to the train onset. This field allows removing these initial cycles.
 
 In this example, a visual stimulus is flashed at a frequency of 8.2 Hz. The total number of repetitions is 10. Hence, a train of stimulation lasts 10/8.2=1.22 s. Because we have chosen to not exclude initial cycles, the function will segment the data into epochs extending between 0 and 1.22 s relative to the onsets of event L_2.
+
+***
+
+### Segment epochs in successive chunks
+
+This function is used to segment epochs into successive chunks of data. This is useful to segment EEG epochs during which a stimulus is repeated periodically (steady-state evoked potentials) into epochs circumscribing each event of a train.
+
+![chunk_epochs](chunk_epochs.png)
+
+* **Onset of first chunk in epoch.** The latency of the first repeated event in the epoch. For example, if the train starts at latency = 0 s, the onset of the first chunk in the epoch should be set to 0 s.
+* **Duration of each chunk.** The duration of each chunk. For example, if your stimulus is repeated periodically at a frequency of 1 Hz, you may want to cut the epoch into chunks lasting 1 s.
+* **Interval between the onset of successive chunks.** The time interval between two events in the train. For example, if your stimulus is repeated periodically at a frequency of 1 Hz, you will want to set the time interval to 1 s.
