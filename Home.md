@@ -26,7 +26,7 @@
 
 ## Preprocessing
 + [DC removal and linear detrend](https://github.com/NOCIONS/letswave6/wiki/DC-removal-and-linear-detrend)
-+ Reference
++ [Reference](https://github.com/NOCIONS/letswave6/wiki/Rereference)
 + Frequency filters
 + Spatial filters
 + Segmentation
