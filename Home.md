@@ -31,7 +31,7 @@
 + [Spatial filters (ICA)](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA))
 + [Epoch segmentation](https://github.com/NOCIONS/letswave6/wiki/Segmentation)
 + [Baseline operations](https://github.com/NOCIONS/letswave6/wiki/Baseline-operations)
-+ Artifacts
++ [Artefact rejection and suppression](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression)
 + Current source density (CSD)
 + Frequency transforms
 + Time-frequency filters
