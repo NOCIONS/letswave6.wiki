@@ -1,9 +1,9 @@
 Segmentation functions are used to segment continuous recordings into a series of epochs of a given length.
 
-+ Segmentation relative to events
-+ Segmentation relative to events (one file per event code)
-+ Segmentation relative to events (SS-EPs)
-+ Segment epochs in successive chunks (SS-EPs)
++ [Segmentation relative to events](https://github.com/NOCIONS/letswave6/wiki/Segmentation#segmentation-relative-to-events)
++ [Segmentation relative to events (one file per event code)](https://github.com/NOCIONS/letswave6/wiki/Segmentation#segmentation-relative-to-events-one-file-per-event-code)
++ [Segmentation relative to events (SS-EPs)](https://github.com/NOCIONS/letswave6/wiki/Segmentation#segmentation-relative-to-events-ss-eps)
++ [Segment epochs in successive chunks (SS-EPs)](https://github.com/NOCIONS/letswave6/wiki/Segmentation#segment-epochs-in-successive-chunks)
 
 ***
 
