@@ -1,5 +1,5 @@
 Two types of filters are implemented in Letswave : 
-+ Butterworth filters (bandpass, low pass, high pass, notch)
++ [Butterworth filters] (bandpass, low pass, high pass, notch)
 + FFT filters (bandpass, low pass, high pass, notch)
 
 ***
