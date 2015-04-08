@@ -23,3 +23,7 @@
 + [Delete duplicate events](https://github.com/NOCIONS/letswave6/wiki/Delete-duplicate-events)
 + [Create events from level trigger](https://github.com/NOCIONS/letswave6/wiki/Create-events-from-level-trigger)
 + [Merge event codes and latencies](https://github.com/NOCIONS/letswave6/wiki/Merge-event-codes-and-latencies)
+
+## Preprocessing
++ Frequency filters
++ 
