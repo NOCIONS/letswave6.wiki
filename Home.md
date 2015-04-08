@@ -29,7 +29,7 @@
 + [Reference](https://github.com/NOCIONS/letswave6/wiki/Rereference)
 + [Frequency filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters)
 + [Spatial filters (ICA)](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA))
-+ [Segmentation](https://github.com/NOCIONS/letswave6/wiki/Segmentation)
++ [Epoch segmentation](https://github.com/NOCIONS/letswave6/wiki/Segmentation)
 + Baseline operations
 + Artifacts
 + Current source density (CSD)
