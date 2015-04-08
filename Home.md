@@ -25,5 +25,15 @@
 + [Merge event codes and latencies](https://github.com/NOCIONS/letswave6/wiki/Merge-event-codes-and-latencies)
 
 ## Preprocessing
++ DC removal and linear detrend
++ Reference
 + Frequency filters
-+ 
++ Spatial filters
++ Segmentation
++ Baseline operations
++ Artifacts
++ Current source density (CSD)
++ Frequency transforms
++ Time-frequency filters
++ Resample signals
++ Arrange signals
