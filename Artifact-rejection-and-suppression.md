@@ -1,10 +1,10 @@
 These functions are used to identify and reject epochs contaminated by artefacts : 
-+ Reject epochs (visual inspection)
-+ Reject epochs (amplitude criterion)
++ [Reject epochs (visual inspection)](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression#reject-epochs-visual-inspection)
++ [Reject epochs (amplitude criterion)](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression#reject-epochs-amplitude-criterion)
 
 These functions are used to suppress short-lasting artefacts such as stimulus artefacts : 
-+ Suppress artefact (based on latency)
-+ Suppress artefact (based on events)
++ [Suppress artefact (based on latency)](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression#suppress-artefact-latency-defined)
++ [Suppress artefact (based on events)](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression#suppress-artefact-event-defined)
 
 In addition, the [Interpolate channels using the signal from neighbouring channels](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#interpolate-channel-using-the-signals-from-neighbouring-channels) function to reconstructed a single artefacted channel. 
 
