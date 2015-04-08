@@ -1,11 +1,11 @@
 Blind source separation (BSS) using an Independent Component Analysis (ICA) can be used to apply a spatial filter to your data. This can be used to efficiently remove artifacts such as eye blinks and eye movements, as well as electromyographic and electrocardiographic activity (see [Jung et al. 2000](http://www.ncbi.nlm.nih.gov/pubmed/10731767)). In addition, ICA can be used to isolate independent sources of activity contributing to event-related potentials (see [Mouraux et al. 2010](http://www.ncbi.nlm.nih.gov/pubmed/19339457)).
 
-+ Compute ICA matrix. 
-+ Compute ICA matrix (merged). 
-+ Apply ICA filter. 
-+ Assign ICA matrix. 
-+ ICA unmix signals. 
-+ ICA remix signals. 
++ [Compute ICA matrix](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA)#compute-ica-matrix)
++ [Compute ICA matrix (merged)](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA)#compute-ica-matrix-merged)
++ [Apply ICA filter](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA)#apply-ica-filter)
++ [Assign ICA matrix](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA)#assign-ica-matrix)
++ [ICA unmix signals](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA)#ica--unmix-signals)
++ [ICA remix signals](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA)#ica--remix-signals)
 
 ***
 
