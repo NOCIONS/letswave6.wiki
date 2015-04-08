@@ -38,3 +38,17 @@ This function is used to reject artefacted epochs based on an amplitude criterio
 * **Select channels.** When checked, rejection of epochs based on amplitude criterion will be only performed using the signals measured at the channels selected in the Channels listbox. In this example, the amplitude criterion will only be applied to the signals measured at electrode Cz.
 * **X-axis limits.** When X-axis limits is checked, the amplitude criterion will only be applied to the signal measured during the defined time interval. In this example, the amplitude criterion will only be applied to the signal measured between 0 s and 1 s relative to stimulus onset.
 * **Y-axis limits, Z-axis limits.** For 2D (e.g. time-frequency maps) or 3D data.
+
+***
+
+### Suppress artefact (latency-defined)
+
+This function is used to suppress artifacts always occurring at the same latency (e.g. a stimulation artifact occurring at latency = 0 s).
+
+![suppress_artifact_latency](suppress_artifact_latency.png)
+
+The function will interpolate the values defined by the artifact limits, using the values of the signal measured just before the beginning of the artifact limit, and the signal measured just after the end of the artifact limit. 
+
+The interpolation performed is a linear interpolation.
+
+* **Artifact limit.** The time interval during which the artifact occurs. 
