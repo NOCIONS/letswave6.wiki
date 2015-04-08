@@ -33,3 +33,16 @@ Apply an FFT filter to the dataset(s).
 In this example, we apply a bandpass filter which will remove frequencies below 0.5 Hz and frequencies above 30 Hz. The width of the transition is 0.25 Hz for the low cutoff frequency and 1 Hz for the high cutoff frequency.
 
 ![filter_example](filter_example.png)
+
+***
+
+###FFT notch filter
+
+Apply a notch FFT filter to the dataset(s). In addition to removing the main frequency, the filter can also be used to remove N harmonics of that frequency.
+
+![FFT_notch_filter](FFT_notch_filter.png)
+
+* **Notch frequency.** The frequency to remove from the dataset (e.g. 50 Hz).
+* **Notch width.** The width of the notch filter. (e.g. with a Notch Frequency = 50 Hz and a notch width = 2, the filter will remove all frequencies between 49-51 Hz.
+* **Slope cutoff width.** The width of the transition cutoff, designed using a Hanning function.
+* **Number of harmonics.** The number of harmonics to remove. (e.g. with a Notch Frequency = 2 and Number of Harmonics = 2, the filter will remove two frequencies: 50 Hz and 100 Hz).
