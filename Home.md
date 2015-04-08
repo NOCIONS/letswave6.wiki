@@ -30,7 +30,7 @@
 + [Frequency filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters)
 + [Spatial filters (ICA)](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA))
 + [Epoch segmentation](https://github.com/NOCIONS/letswave6/wiki/Segmentation)
-+ Baseline operations
++ [Baseline operations](https://github.com/NOCIONS/letswave6/wiki/Baseline-operations)
 + Artifacts
 + Current source density (CSD)
 + Frequency transforms
