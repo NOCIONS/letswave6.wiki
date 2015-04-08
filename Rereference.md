@@ -1,5 +1,5 @@
-+ The **Rereference function** allows expressing signals using a new reference.
-+ The **Rereference (custom montage) function** allows designing custom bipolar montages.
++ The [Rereference function](https://github.com/NOCIONS/letswave6/wiki/Rereference#rereference-custom-montage) allows expressing signals using a new reference.
++ The [Rereference (custom montage) function](https://github.com/NOCIONS/letswave6/wiki/Rereference#rereference-custom-montage) allows designing custom bipolar montages.
 
 ***
 
