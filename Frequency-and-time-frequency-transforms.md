@@ -1,0 +1,20 @@
+Letswave implements the following frequency and time-frequency methods : 
++ Fast Fourier Transform (FFT)
++ Inverse FFT
++ Hilbert transform
++ Short-term FFT 
++ Short-term FFT (as implemented in Zhang et al. 2012)
++ Continuous wavelet transform (CWT)
++ Fast CWT (as implemented in Mouraux et al. 2003)
+
+***
+
+### Fast Fourier Transform (FFT)
+
+Compute a discrete Fourier transform (DFT), computed with a fast Fourier transform (FFT) algorithm, as implemented in Matlab ([link](http://nl.mathworks.com/help/matlab/ref/fft.html)).
+
+![FFT](FFT.png)
+
+* **FFT output.** After computing the FFT, the result can be used to express the frequency spectrum of the amplitude, phase, real part, imaginary part, or complex number. 
+* **Output only first half of spectrum.** If you are using the FFT to assess the amplitude or power spectrum of your signal, only the first half of the spectrum is needed, as the second half is a mirror image of the first half. Indeed, for a real signal, the FFT spectrum will be conjugate symmetric which means that the second half of the spectrum is a mirror image of the first half centred around the Nyquist frequency, (sampling rate / 2).
+* **Normalize amplitudes.** The results of the FFT can be divided by N/2, where N is the length of data. This normalisation is required to match the amplitudes of the FFT spectrum with those of the original signal.
