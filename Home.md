@@ -14,6 +14,6 @@
 
 ## Edit
 + [Electrodes](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information)
-+ Tags
++ [Tags](https://github.com/NOCIONS/letswave6/wiki/Tags)
 + Epoch data
 + Properties
