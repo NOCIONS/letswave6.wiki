@@ -19,7 +19,7 @@
 + [Properties](https://github.com/NOCIONS/letswave6/wiki/Edit-properties)
 
 ## Events
-Browse and edit events
-Delete duplicate events
-Create events from level trigger
-Merge event codes and latencies
++ [Browse and edit events](https://github.com/NOCIONS/letswave6/wiki/Browse-and-edit-events)
++ [Delete duplicate events](https://github.com/NOCIONS/letswave6/wiki/Delete-duplicate-events)
++ [Create events from level trigger](https://github.com/NOCIONS/letswave6/wiki/Create-events-from-level-trigger)
++ [Merge event codes and latencies](https://github.com/NOCIONS/letswave6/wiki/Merge-event-codes-and-latencies)
