@@ -32,7 +32,7 @@
 + [Epoch segmentation](https://github.com/NOCIONS/letswave6/wiki/Segmentation)
 + [Baseline operations](https://github.com/NOCIONS/letswave6/wiki/Baseline-operations)
 + [Artefact rejection and suppression](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression)
-+ Current source density (CSD)
++ [Current source density (CSD)](https://github.com/NOCIONS/letswave6/wiki/Current-source-density-(CSD))
 + Frequency transforms
 + Time-frequency filters
 + Resample signals
