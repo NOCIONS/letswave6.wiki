@@ -29,7 +29,7 @@ The following **methods** can be used to constrain ICA:
 This function is identical to the COMPUTE ICA MATRIX function except for the fact that ICA is performed after merging multiple datasets. The obtained ICA matrix is then assigned to each original dataset.
 This is useful if you wish to obtain _a single matrix for multiple datasets that have all been obtained during the same recording_. Note that this is valid if and only if it is reasonable to assume that all the datasets can be explained by a single set of independent components, each projecting identically to the different channels across datasets.
 
-![compute_ICA_merged](compute_ICA_merged)
+![compute_ICA_merged](compute_ICA_merged.png)
 
 ***
 
