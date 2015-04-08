@@ -48,3 +48,31 @@ The lower graph shows the EEG time course for the selected dataset and epoch. Th
 * **IC topo.** Plot the scalp topography of the selected ICs.
 * **All/None.** Select or unselect all ICs in the ICs to remove listbox.
 
+***
+
+### Assign ICA matrix
+
+Assign an existing ICA matrix of a given dataset to another dataset.
+
+![assign_ICA_matrix](assign_ICA_matrix.png)
+
+* **Load dataset with ICA matrix.** Select a dataset which already has an associated ICA matrix. 
+
+***
+
+### ICA : unmix signals
+
+Unmix original signals into a set of independent components (ICs). 
+This requires a dataset with an associated ICA matrix.
+
+![ICA_unmix_signals](ICA_unmix_signals.png)
+
+***
+
+### ICA : remix signals
+
+Remix independent components (ICs) into mixed signals.
+
+![ICA_remix_signals](ICA_remix_signals.png)
+
+* **Select ICs to remix.** It is possible to remix only a selection of independent components (ICs), for example, to only keep ICs which do not contain an artifact. In this example, the remixed signals will include the signals contained in all ICs except IC2 and IC3.
