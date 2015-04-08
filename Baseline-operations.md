@@ -1,7 +1,7 @@
 Baseline operations are used to express signals (epoched data) relative to a reference interval.
 
-+ Baseline correction
-+ Frequency spectrum SNR (SS-EPs)
++ [Baseline correction](https://github.com/NOCIONS/letswave6/wiki/Baseline-operations#baseline-correction)
++ [Frequency spectrum SNR (SS-EPs)](https://github.com/NOCIONS/letswave6/wiki/Baseline-operations#frequency-spectrum-snr-ss-eps)
 
 ***
 
@@ -25,4 +25,3 @@ This function is used to express the magnitude of steady-state evoked potentials
 * **Range of surrounding bins defining baseline.** Each bin of the frequency spectrum will be expressed relative to the amplitude of the frequency spectrum obtained at surrounding bins. This parameter defines the range of surrounding frequency bins that should be used to compute the baseline operation. In this example, each bin (i) will be expressed relative to bins (i-2 to i-5 and i+2 to i+5). When defining this interval, it is important to take into consideration the frequency resolution of your FFT, as well as the spread of your response (SS-EP) in the frequency domain (Is it restricted to a single frequency bin? does it spread to several frequency bins?) 
 * **Number of extreme bins to remove (min and max).** This option allows discarding extreme values in the reference interval (defined by the range of surrounding bins). This can be useful to avoid effects due to the presence of artifacts in the surrounding frequency bins.
 * **Operation.**  Several operations can be applied: _subtract_ (subtract the mean of the reference interval), _SNR_ (express as the ratio of the reference interval),  _zscore_ (express as the standard deviation relative to the distribution of the reference interval), _percent_ (express as percentage of difference relative to the mean of the reference interval).
-
