@@ -2,7 +2,7 @@ These functions are used to identify and reject epochs contaminated by artefacts
 + Reject epochs (visual inspection)
 + Reject epochs (amplitude criterion)
 
-These functions are used to suppress short-lasting artefacts such as stimulation artefacts : 
+These functions are used to suppress short-lasting artefacts such as stimulus artefacts : 
 + Suppress artefact (based on latency)
 + Suppress artefact (based on events)
 
