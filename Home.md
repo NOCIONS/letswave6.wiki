@@ -28,7 +28,7 @@
 + [DC removal and linear detrend](https://github.com/NOCIONS/letswave6/wiki/DC-removal-and-linear-detrend)
 + [Reference](https://github.com/NOCIONS/letswave6/wiki/Rereference)
 + [Frequency filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters)
-+ [Spatial filters](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA))
++ [Spatial filters (ICA)](https://github.com/NOCIONS/letswave6/wiki/Spatial-filters-(ICA))
 + Segmentation
 + Baseline operations
 + Artifacts
