@@ -17,3 +17,9 @@
 + [Tags](https://github.com/NOCIONS/letswave6/wiki/Tags)
 + [Epoch data](https://github.com/NOCIONS/letswave6/wiki/Epoch-data)
 + [Properties](https://github.com/NOCIONS/letswave6/wiki/Edit-properties)
+
+## Events
+Browse and edit events
+Delete duplicate events
+Create events from level trigger
+Merge event codes and latencies
