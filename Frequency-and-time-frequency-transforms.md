@@ -28,3 +28,11 @@ Compute the inverse FFT transform. This requires a dataset with _complex_ FFT va
 ![inverse_FFT](inverse_FFT.png)
 
 * **Force the output to be real.** Due to slight rounding imprecisions, the inverse FFT of the the FFT of a real signal may, in some cases, not return real values. To ensure that the output are real values, check this option. 
+
+***
+
+### Hilbert transform
+
+Compute the Hilbert transform, as implemented in Matlab ([link](http://nl.mathworks.com/help/signal/ref/hilbert.html)).
+
+![hilbert](hilbert.png)
