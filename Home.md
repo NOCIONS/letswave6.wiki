@@ -25,7 +25,7 @@
 + [Merge event codes and latencies](https://github.com/NOCIONS/letswave6/wiki/Merge-event-codes-and-latencies)
 
 ## Preprocessing
-+ DC removal and linear detrend
++ [DC removal and linear detrend](https://github.com/NOCIONS/letswave6/wiki/DC-removal-and-linear-detrend)
 + Reference
 + Frequency filters
 + Spatial filters
