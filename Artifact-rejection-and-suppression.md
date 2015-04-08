@@ -52,3 +52,18 @@ The function will interpolate the values defined by the artifact limits, using t
 The interpolation performed is a linear interpolation.
 
 * **Artifact limit.** The time interval during which the artifact occurs. 
+
+***
+
+### Suppress artefact (event-defined)
+
+This function is used to suppress artifacts always occurring at the same latency relative to an event in continuous data (e.g. a stimulation artifact occurring at latency = 0 s relative to a given event).
+
+![suppress_artifact_event](suppress_artifact_event.png)
+
+The function will interpolate the values defined by the artifact limits, using the values of the signal measured just before the beginning of the artifact limit, and the signal measured just after the end of the artifact limit. 
+
+The interpolation performed is a linear interpolation.
+
+* **Event code.** The code of the events defining the latency of the artefacts.
+* **Artefact limit.** The time interval during which the artifact occurs. 
