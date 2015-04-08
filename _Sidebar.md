@@ -12,4 +12,4 @@
 + [Electrodes](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information)
 + [Tags](https://github.com/NOCIONS/letswave6/wiki/Tags)
 + [Epoch data](https://github.com/NOCIONS/letswave6/wiki/Epoch-data)
-+ Properties
++ [Properties](https://github.com/NOCIONS/letswave6/wiki/Edit-properties)
