@@ -25,3 +25,16 @@ The left Epoch listbox selects a given epoch. The selected epoch is displayed as
 * **Reset.** Clears the list of rejected epochs.
 * **Amplitude criterion.** This can be used to automatically select epochs with absolute values exceeding a given amplitude criterion. The criterion will be applied to the signals measured at the selected channel. 
 * **X-axis and Y-axis.** The scales of the X-axis and Y-axis can be defined manually by editing the X- and Y-axis range. It can also be adjusted automatically using the **Auto** buttons.
+
+***
+
+### Reject epochs (amplitude criterion)
+
+This function is used to reject artefacted epochs based on an amplitude criterion.
+
+![reject_epochs_amplitude](reject_epochs_amplitude.png)
+
+* **Amplitude criterion.** The amplitude criterion. If, in a given epoch, the absolute value of the signal exceeds the amplitude criterion, the epoch will be rejected. 
+* **Select channels.** When checked, rejection of epochs based on amplitude criterion will be only performed using the signals measured at the channels selected in the Channels listbox. In this example, the amplitude criterion will only be applied to the signals measured at electrode Cz.
+* **X-axis limits.** When X-axis limits is checked, the amplitude criterion will only be applied to the signal measured during the defined time interval. In this example, the amplitude criterion will only be applied to the signal measured between 0 s and 1 s relative to stimulus onset.
+* **Y-axis limits, Z-axis limits.** For 2D (e.g. time-frequency maps) or 3D data.
