@@ -1,0 +1,27 @@
+These functions are used to identify and reject epochs contaminated by artefacts : 
++ Reject epochs (visual inspection)
++ Reject epochs (amplitude criterion)
+
+These functions are used to suppress short-lasting artefacts such as stimulation artefacts : 
++ Suppress artefact (based on latency)
++ Suppress artefact (based on events)
+
+In addition, the [Interpolate channels using the signal from neighbouring channels](https://github.com/NOCIONS/letswave6/wiki/Edit-electrode-information#interpolate-channel-using-the-signals-from-neighbouring-channels) function to reconstructed a single artefacted channel. 
+
+***
+
+### Reject epochs (visual inspection)
+
+This interactive GUI allows rejecting epochs based on visual inspection. 
+
+![reject_epochs_visual](reject_epochs_visual.png)
+
+The _upper graph_ displays all accepted epochs superimposed in green. The _lower graph_ displays all rejected epochs superimposed in red. If Average epochs is checked, instead of displaying superimposed single-trial waveforms, the graphs display the average of accepted epochs and the average of rejected epochs.
+
+The left Epoch listbox selects a given epoch. The selected epoch is displayed as a thick black waveform in both graphs. The  Channel listbox selects the channel to be displayed in the graphs. 
+
+* **A, R.** The **A** button defines the currently selected epochs as _Accepted_. The **R** button defines the currently selected epochs as _Rejected_. Rejected epochs appear in the _Rejected_ listbox. 
+* **Find Max.** Automatically selects the epoch displaying the greatest amplitude (i.e., in most cases, the epoch most likely to contain an artifact).
+* **Reset.** Clears the list of rejected epochs.
+* **Amplitude criterion.** This can be used to automatically select epochs with absolute values exceeding a given amplitude criterion. The criterion will be applied to the signals measured at the selected channel. 
+* **X-axis and Y-axis.** The scales of the X-axis and Y-axis can be defined manually by editing the X- and Y-axis range. It can also be adjusted automatically using the **Auto** buttons.
