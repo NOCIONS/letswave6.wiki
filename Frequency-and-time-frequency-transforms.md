@@ -7,6 +7,7 @@ Letswave implements the following frequency and time-frequency methods :
 + Fast CWT (as implemented in Mouraux et al. 2003)
 + Hilbert transform
 + Hilbert transform and FFT across multiple frequency bands (experimental)
+
 ***
 
 ### Fast Fourier Transform (FFT)
@@ -62,6 +63,40 @@ Compute a time-frequency transform using the short-term FFT implemented in [Zhan
 * **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of **phase locking values**, you should choose phase as output and choose to average epochs. 
 * **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the ST-FFT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
 
+***
+
+### Continuous Wavelet Transform (CWT)
+
+Compute a time-frequency transform using the Continuous Wavelet Transform as implemented in Matlab.
+
+![CWT](CWT.png)
+
+* **Mother wavelet short name.**  The name of the Mother wavelet. See Matlab for details. A selection of wavelet names can be chosen from the dropdown list.
+* **Lower frequency.** The lowest frequency line to estimate.
+* **Higher frequency.** The highest frequency line to estimate.
+* **Number of lines.** The number of frequency lines to estimate. In this example, the time-frequency map will have 100 lines, extending between 1 and 30 Hz.
+* **Output.** Output the _amplitude_, _power_, _phase_, or _complex value_ of the CWT.
+* **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of **phase locking values**, you should choose phase as output and choose to average epochs. 
+* **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the CWT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
+
+***
+
+### Fast CWT (Mouraux et al. 2003)
+
+Compute a time-frequency transform using the Continuous Wavelet Transform as implemented in [Mouraux et al. (2003)](http://www.ncbi.nlm.nih.gov/pubmed/12686279). The time required to compute the transform is shorter than the time required to compute the transform using the Matlab CWT.
+
+![fast_CWT](fast_CWT.png)
+
+* **Mother wavelet.**  The CWT can be computed using a complex Morlet wavelet, or a complex Hanning wavelet.
+* **Mean frequency.** The mean frequency of the mother wavelet.
+* **Spread.** The spread in time of the mother wavelet. The mean frequency and spread parameters are linked, and define the number of cycles included in the wavelet localizer. Increasing the mean frequency and/or increasing the spread will increase the overall frequency resolution but decrease the temporal resolution of the time-frequency transform. Decreasing the mean frequency and/or decreasing the spread will decrease the overall frequency resolution, but increase the overall time resolution.
+* **Size.** The number of bins used to generate the Mother wavelet. It is not recommended to change this parameter, unless you understand how it may impact your results (see the RLW_fastCWT.m function.
+* **Lower frequency.** The lowest frequency line to estimate.
+* **Higher frequency.** The highest frequency line to estimate.
+* **Number of lines.** The number of frequency lines to estimate. In this example, the time-frequency map will have 100 lines, extending between 1 and 30 Hz.
+* **Postprocessing.** Output the _amplitude_, _power_, _phase_, or _complex value_ of the CWT.
+* **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of **phase locking values**, you should choose phase as output and choose to average epochs. 
+* **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the CWT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
 
 ***
 
