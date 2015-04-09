@@ -42,9 +42,26 @@ Compute a time-frequency transform using a short-term FFT, as implemented in Mat
 * **Lower frequency.** The lower frequency line to estimate.
 * **Higher frequency.** The highest frequency line to estimate.
 * **Number of lines.** The number of frequency lines to estimate. In this example, the time-frequency map will have 100 lines, extending between 1 and 30 Hz.
-* **Postprocess.** Output the amplitude, power, phase, or complex value of the CWT.
-* **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of phase locking values, you should choose phase as output and choose to average epochs. 
-* **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the CWT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
+* **Postprocess.** Output the _amplitude_, _power_, _phase_, or _complex value_ of the ST-FFT.
+* **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of **phase locking values**, you should choose phase as output and choose to average epochs. 
+* **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the ST-FFT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
+
+***
+
+### Short-term FFT (ST-FFT) (Zhang et al.)
+
+Compute a time-frequency transform using the short-term FFT implemented in [Zhang et al. (2012)](http://www.ncbi.nlm.nih.gov/pubmed/22649223).
+
+![ST-FFT_zhang](ST-FFT_zhang.png)
+
+* **Hanning window width (s).**  The width of the Hanning window used to compute the ST-FFT. Increasing the window width will increase the frequency resolution and decrease the temporal resolution. Decreasing the window width will decrease the frequency resolution and increase the temporal resolution.
+* **Lower frequency.** The lower frequency line to estimate.
+* **Higher frequency.** The highest frequency line to estimate.
+* **Number of lines.** The number of frequency lines to estimate. In this example, the time-frequency map will have 100 lines, extending between 1 and 30 Hz.
+* **Postprocess.** Output the _amplitude_, _power_, _phase_, or _complex value_ of the ST-FFT.
+* **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of **phase locking values**, you should choose phase as output and choose to average epochs. 
+* **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the ST-FFT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
+
 
 ***
 
@@ -75,4 +92,3 @@ The output is a 2D matrix where x-axis is frequency (FFT of the Hilbert transfor
 * **Bandpass width (Hz).** The width of the FFT bandpass filter.
 * **Frequency lines.** The number of frequency lines to compute (extending between the lower and higher frequency).
 * **Transition width (Hz).** The width of the Hanning function used to compute the transition of the bandpass FFT filter.
-
