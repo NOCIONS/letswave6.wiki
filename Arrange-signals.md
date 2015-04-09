@@ -10,5 +10,49 @@
 + Sort epochs according to epoch data. Sort epochs of a dataset according to the values stored in an epoch data field.
 + Sort epochs according to event latencies. Sort epochs of a dataset according to the latencies of events.
 
+***
+
+### Rearrange or delete epochs
+
+***
+
+### Rearrange or delete channels
+
+***
+
+### Rearrange or delete indexes
+
+***
+
+### Equalise number of epochs across datasets
+
+***
+
+### Merge epochs of multiple datasets
+
+***
+
+### Merge channels of multiple datasets
+
+***
+
+### Merge indexes of multiple datasets
+
+***
+
+### Select epochs according to epoch data
+
+***
+
+### Select epochs according to event latencies
+
+***
+
+### Sort epochs according to epoch data
+
+***
+
+### Sort epochs according to event latencies
+
 
 
