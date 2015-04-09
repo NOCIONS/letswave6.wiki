@@ -43,9 +43,13 @@ Compute the Hilbert transform, as implemented in Matlab ([link](http://nl.mathwo
 ### Hilbert transform and FFT across multiple frequency bands
 
 This function is still experimental, and performs the following steps : 
+
 1. Applies an FFT bandpass filter with a given bandwidth, across the defined range of frequencies.
+
 2. Compute the Hilbert transform for each filtered signal.
+
 3. Compute the FFT of each transform.
+
 The output is a 2D matrix where x-axis is frequency (FFT of the Hilbert transform) and y-axis is frequency (range of frequencies of the bandpass filters).
 
 ![hilbert_bands](hilbert_bands.png)
