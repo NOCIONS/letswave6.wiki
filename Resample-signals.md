@@ -42,3 +42,18 @@ Resample signals using a user-defined samplingrate. The signals will be interpol
 * **Change Y-dimension sampling rate.** This option is available if the dataset contains a Y dimension.
 * **Change Z-dimension sampling rate.** This option is available if the dataset contains a Z dimension.
 * **Interpolation method.** Several methods can be used for interpolation. See this [link](http://www.mathworks.com/help/vision/ug/interpolation-methods.html) for details. 
+
+*** 
+
+### New channel : linear mix
+
+Create a new channel, based on a linear mixture of existing channels. 
+
+![new_channel_linear_mix](new_channel_linear_mix.png)
+
+* **Channel mixture.** The new channel is defined by setting this table. The > button allows adding selected channels to the channel mixture. The >> button adds all available channels to the mixture. The << button removes all channels from the mixture. You can then set individual weights for each channel. In this example, the new channel will be a mixture of the signals measured at channels F3, FZ and F4 : NEWCHAN = 0.25*F3 + 0.5*FZ + 0.25*F4.
+* **Mixed channel name.** The name of the new mixed channel.
+* **Keep original channels.** When checked, the new channel will be appended to the existing channels. When unchecked, the output dataset will only contain the new channel.
+* **Set all Weights = 1.** Set all weights to 1. 
+* **Set all Weights = 0.** Set all weights to 0.
+
