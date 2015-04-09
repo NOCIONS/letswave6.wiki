@@ -1,13 +1,12 @@
 Letswave implements the following frequency and time-frequency methods : 
 + Fast Fourier Transform (FFT)
 + Inverse FFT
-+ Hilbert transform
-+ Hilbert transform and FFT across multiple frequency bands (experimental)
 + Short-term FFT 
 + Short-term FFT (as implemented in Zhang et al. 2012)
 + Continuous wavelet transform (CWT)
 + Fast CWT (as implemented in Mouraux et al. 2003)
-
++ Hilbert transform
++ Hilbert transform and FFT across multiple frequency bands (experimental)
 ***
 
 ### Fast Fourier Transform (FFT)
@@ -29,6 +28,23 @@ Compute the inverse FFT transform. This requires a dataset with _complex_ FFT va
 ![inverse_FFT](inverse_FFT.png)
 
 * **Force the output to be real.** Due to slight rounding imprecisions, the inverse FFT of the the FFT of a real signal may, in some cases, not return real values. To ensure that the output are real values, check this option. 
+
+***
+
+### Short-term FFT (ST-FFT)
+
+Compute a time-frequency transform using a short-term FFT, as implemented in Matlab.
+
+![ST-FFT](ST-FFT.png)
+
+* **Hanning window width (s).**  The width of the Hanning window used to compute the ST-FFT. Increasing the window width will increase the frequency resolution and decrease the temporal resolution. Decreasing the window width will decrease the frequency resolution and increase the temporal resolution.
+* **Sliding step.** The default value is 1. In that case, the FFT will be computed for each bin (sample) of the time series. If you increase this value, the FFT will be computed every N bins. For example, if your time series has 1000 samples, the time-frequency map will have 1000 time samples if the sliding step = 1, and will have 500 samples if the sliding step = 2.
+* **Lower frequency.** The lower frequency line to estimate.
+* **Higher frequency.** The highest frequency line to estimate.
+* **Number of lines.** The number of frequency lines to estimate. In this example, the time-frequency map will have 100 lines, extending between 1 and 30 Hz.
+* **Postprocess.** Output the amplitude, power, phase, or complex value of the CWT.
+* **Average epochs.** If you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of the average power or amplitude as a function of time and frequency, you may choose to average epochs such as to avoid storing a very large dataset containing the time-frequency maps of each single trial. Also, if you are applying the time-frequency transform to single trials such as to obtain a time-frequency map of phase locking values, you should choose phase as output and choose to average epochs. 
+* **Segment data relative to events.** If you are applying the CWT to a continuous EEG dataset, you can choose to segment the obtained time-frequency maps relative to the onset of a given event and, eventually, to average these epochs to obtain average time-frequency maps. The **X start** and **Y start** fields define the onset and offset of the epoch segmentation. Applying the CWT to continuous data is interesting because it avoids border effects due to zero-padding. However, this will be possible if and only if your system is equipped with a large amount of memory.
 
 ***
 
@@ -59,5 +75,4 @@ The output is a 2D matrix where x-axis is frequency (FFT of the Hilbert transfor
 * **Bandpass width (Hz).** The width of the FFT bandpass filter.
 * **Frequency lines.** The number of frequency lines to compute (extending between the lower and higher frequency).
 * **Transition width (Hz).** The width of the Hanning function used to compute the transition of the bandpass FFT filter.
-
 
