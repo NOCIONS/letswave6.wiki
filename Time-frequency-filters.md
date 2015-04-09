@@ -1,6 +1,8 @@
 These functions allow applying a time-frequency filter to single-trial EEG/MEG data, as implemented in [Hu et al. (2012)](http://www.ncbi.nlm.nih.gov/pubmed/20004255).
 
-The procedure is used to enhance the signal-to-noise ratio of single-trial ERPs, and involves the following two steps: (1) building a time-frequency filter template and (2) applying the time-frequency filter template to single-trial data.
+The procedure is used to enhance the signal-to-noise ratio of single-trial ERPs, and involves the following two steps: (1) [building a time-frequency filter template](https://github.com/NOCIONS/letswave6/wiki/Time-frequency-filters#build-wavelet-filter) and (2) [applying the time-frequency filter template](https://github.com/NOCIONS/letswave6/wiki/Time-frequency-filters#applying-wavelet-filter) to single-trial data.
+
+See also the [Single trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis) section.
 
 ***
 
@@ -24,4 +26,3 @@ Apply a time-frequency filter computed using the Build Wavelet Filter function, 
 
 * **Select wavelet filter template.** Select the dataset containing the wavelet filter template.
 * **Channels.** Select the channel(s) onto which the time-frequency filter template should be applied. 
-
