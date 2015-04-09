@@ -3,13 +3,6 @@
 **User interface**
 + [Main user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface)
 
-
-
-
-
-
-
-
 **File** 
 + [Import signals](https://github.com/NOCIONS/letswave6/wiki/Import-signals)
 + [Export signals](https://github.com/NOCIONS/letswave6/wiki/Export-signals)
@@ -27,7 +20,7 @@
 + [Create events from level trigger](https://github.com/NOCIONS/letswave6/wiki/Create-events-from-level-trigger)
 + [Merge event codes and latencies](https://github.com/NOCIONS/letswave6/wiki/Merge-event-codes-and-latencies)
 
-** Pre-processing
+**Pre-processing
 + [DC removal and linear detrend](https://github.com/NOCIONS/letswave6/wiki/DC-removal-and-linear-detrend)
 + [Reference](https://github.com/NOCIONS/letswave6/wiki/Rereference)
 + [Frequency filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters)
