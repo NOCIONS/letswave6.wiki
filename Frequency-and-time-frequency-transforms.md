@@ -1,12 +1,12 @@
 Letswave implements the following frequency and time-frequency methods : 
-+ Fast Fourier Transform (FFT)
-+ Inverse FFT
-+ Short-term FFT 
-+ Short-term FFT (as implemented in Zhang et al. 2012)
-+ Continuous wavelet transform (CWT)
-+ Fast CWT (as implemented in Mouraux et al. 2003)
-+ Hilbert transform
-+ Hilbert transform and FFT across multiple frequency bands (experimental)
++ [Fast Fourier Transform (FFT)](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#fast-fourier-transform-fft)
++ [Inverse FFT](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#inverse-fft)
++ [Short-term FFT](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#short-term-fft-st-fft)
++ [Short-term FFT (as implemented in Zhang et al. 2012)](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#short-term-fft-st-fft-zhang-et-al)
++ [Continuous wavelet transform (CWT)](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#continuous-wavelet-transform-cwt)
++ [Fast CWT (as implemented in Mouraux et al. 2003)](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#fast-cwt-mouraux-et-al-2003)
++ [Hilbert transform](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#hilbert-transform)
++ [Hilbert transform and FFT across multiple frequency bands (experimental)](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms#hilbert-transform-and-fft-across-multiple-frequency-bands)
 
 ***
 
