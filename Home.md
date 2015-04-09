@@ -33,7 +33,7 @@
 + [Baseline operations](https://github.com/NOCIONS/letswave6/wiki/Baseline-operations)
 + [Artefact rejection and suppression](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression)
 + [Current source density (CSD)](https://github.com/NOCIONS/letswave6/wiki/Current-source-density-(CSD))
-+ Frequency transforms
++ [Frequency and time-frequency transforms](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms)
 + Time-frequency filters
 + Resample signals
 + Arrange signals
