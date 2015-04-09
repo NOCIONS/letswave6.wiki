@@ -1,7 +1,7 @@
-+ [Crop signals]. Crop signals along the X/Y/Z dimension(s).
-+ [Downsample signals]. Downsample signals using a user-defined integer ratio.
-+ [Resample signals]. Resample signals using a user-defined samplingrate. 
-+ [New channel : linear mix]. Create a new channel, based on a linear mixture of existing channels.
++ [Crop signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals#crop-signals). Crop signals along the X/Y/Z dimension(s).
++ [Downsample signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals#downsample-signals). Downsample signals using a user-defined integer ratio.
++ [Resample signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals#resample-signals). Resample signals using a user-defined samplingrate. 
++ [New channel : linear mix](https://github.com/NOCIONS/letswave6/wiki/Resample-signals#new-channel--linear-mix). Create a new channel, based on a linear mixture of existing channels.
 
 ***
 
@@ -56,4 +56,3 @@ Create a new channel, based on a linear mixture of existing channels.
 * **Keep original channels.** When checked, the new channel will be appended to the existing channels. When unchecked, the output dataset will only contain the new channel.
 * **Set all Weights = 1.** Set all weights to 1. 
 * **Set all Weights = 0.** Set all weights to 0.
-
