@@ -36,7 +36,7 @@
 + [Frequency and time-frequency transforms](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms)
 + [Time-frequency filters](https://github.com/NOCIONS/letswave6/wiki/Time-frequency-filters)
 + [Resample signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals)
-+ Arrange signals
++ [Arrange signals](https://github.com/NOCIONS/letswave6/wiki/Arrange-signals)
 
 ## Post-processing
 + [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
