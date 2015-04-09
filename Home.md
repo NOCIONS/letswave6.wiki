@@ -34,9 +34,9 @@
 + [Artefact rejection and suppression](https://github.com/NOCIONS/letswave6/wiki/Artifact-rejection-and-suppression)
 + [Current source density (CSD)](https://github.com/NOCIONS/letswave6/wiki/Current-source-density-(CSD))
 + [Frequency and time-frequency transforms](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms)
-+ Time-frequency filters
++ [Time-frequency filters](https://github.com/NOCIONS/letswave6/wiki/Time-frequency-filters)
 + Resample signals
 + Arrange signals
 
 ## Post-processing
-+ [Single-trial analysis]
++ [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
