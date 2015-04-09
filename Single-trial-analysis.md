@@ -1,8 +1,8 @@
 These functions use the [STEP method](http://www.iannettilab.net/n1measure/) to estimate the latency and amplitude of ERP peaks at single-trial level. See [Hu et al. (2010)](http://www.ncbi.nlm.nih.gov/pubmed/20004255) for details. Two methods are implemented. Both methods are based on a multiple linear regression approach. 
 
-In the first method, a regressor and its temporal derivative are obtained from the across-trial average waveform. This basis set is then regressed against the corresponding time window of each single trial ERP waveform, thus yielding a latency and amplitude value for each ERP peak.
+In the [first method](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis#multiple-linear-regression-mlr), a regressor and its temporal derivative are obtained from the across-trial average waveform. This basis set is then regressed against the corresponding time window of each single trial ERP waveform, thus yielding a latency and amplitude value for each ERP peak.
 
-In the second method, an additional dispersion term is added to the regression, taking into account shape distortions to estimate the single-trial latency and amplitude of ERP peaks. The method is detailed in [Hu et al. (2011)](http://www.ncbi.nlm.nih.gov/pubmed/21880936).
+In the [second method](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis#multiple-linear-regression-with-dispersion-term-mlrd), an additional dispersion term is added to the regression, taking into account shape distortions to estimate the single-trial latency and amplitude of ERP peaks. The method is detailed in [Hu et al. (2011)](http://www.ncbi.nlm.nih.gov/pubmed/21880936).
 
 ***
 
