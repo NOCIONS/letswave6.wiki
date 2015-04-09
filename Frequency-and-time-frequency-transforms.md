@@ -2,6 +2,7 @@ Letswave implements the following frequency and time-frequency methods :
 + Fast Fourier Transform (FFT)
 + Inverse FFT
 + Hilbert transform
++ Hilbert transform and FFT across multiple frequency bands (experimental)
 + Short-term FFT 
 + Short-term FFT (as implemented in Zhang et al. 2012)
 + Continuous wavelet transform (CWT)
@@ -36,3 +37,23 @@ Compute the inverse FFT transform. This requires a dataset with _complex_ FFT va
 Compute the Hilbert transform, as implemented in Matlab ([link](http://nl.mathworks.com/help/signal/ref/hilbert.html)).
 
 ![hilbert](hilbert.png)
+
+***
+
+### Hilbert transform and FFT across multiple frequency bands
+
+This function is still experimental, and performs the following steps : 
+1. Applies an FFT bandpass filter with a given bandwidth, across the defined range of frequencies.
+2. Compute the Hilbert transform for each filtered signal.
+3. Compute the FFT of each transform.
+The output is a 2D matrix where x-axis is frequency (FFT of the Hilbert transform) and y-axis is frequency (range of frequencies of the bandpass filters).
+
+![hilbert_bands](hilbert_bands.png)
+
+* **Lower frequency (Hz).** The lowest central frequency to explore.
+* **Higher frequency (Hz).** The highest central frequency to explore.
+* **Bandpass width (Hz).** The width of the FFT bandpass filter.
+* **Frequency lines.** The number of frequency lines to compute (extending between the lower and higher frequency).
+* **Transition width (Hz).** The width of the Hanning function used to compute the transition of the bandpass FFT filter.
+
+
