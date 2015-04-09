@@ -20,7 +20,7 @@
 + [Create events from level trigger](https://github.com/NOCIONS/letswave6/wiki/Create-events-from-level-trigger)
 + [Merge event codes and latencies](https://github.com/NOCIONS/letswave6/wiki/Merge-event-codes-and-latencies)
 
-**Pre-processing
+**Pre-processing**
 + [DC removal and linear detrend](https://github.com/NOCIONS/letswave6/wiki/DC-removal-and-linear-detrend)
 + [Reference](https://github.com/NOCIONS/letswave6/wiki/Rereference)
 + [Frequency filters](https://github.com/NOCIONS/letswave6/wiki/Frequency-filters)
@@ -34,5 +34,5 @@
 + [Resample signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals)
 + Arrange signals
 
-** Post-processing
+**Post-processing**
 + [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
