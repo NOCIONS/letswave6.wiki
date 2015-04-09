@@ -35,7 +35,7 @@
 + [Current source density (CSD)](https://github.com/NOCIONS/letswave6/wiki/Current-source-density-(CSD))
 + [Frequency and time-frequency transforms](https://github.com/NOCIONS/letswave6/wiki/Frequency-and-time-frequency-transforms)
 + [Time-frequency filters](https://github.com/NOCIONS/letswave6/wiki/Time-frequency-filters)
-+ Resample signals
++ [Resample signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals)
 + Arrange signals
 
 ## Post-processing
