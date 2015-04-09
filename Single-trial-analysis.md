@@ -1,1 +1,5 @@
-in construction
+These functions can be used to estimate the latency and amplitude of ERP peaks at single-trial level. See [Hu et al. (2010)](http://www.ncbi.nlm.nih.gov/pubmed/20004255) for details. See also this [link](http://www.iannettilab.net/n1measure/) for details. Two methods are implemented. Both methods are based on a multiple linear regression approach. 
+
+In the first method, a regressor and its temporal derivative are obtained from the across-trial average waveform. This basis set is then regressed against the corresponding time window of each single trial ERP waveform, thus yielding a latency and amplitude value for each ERP peak.
+
+In the second method, an additional dispersion term is added to the regression, taking into account shape distortions to estimate the single-trial latency and amplitude of ERP peaks. The method is detailed in [Hu et al. (2011)](http://www.ncbi.nlm.nih.gov/pubmed/21880936).
