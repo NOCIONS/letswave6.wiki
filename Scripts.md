@@ -7,7 +7,7 @@ Scripts make it possible to apply a succession of operations to one or more data
 The first step is to add functions to your script. This can be done using the Add, Insert, Delete, Up and Down buttons:
 * **Script items library.** This listbox contains all the categories of scriptable functions. When you choose a given category, the lower listbox displays all available functions for that category.
 * **Add.** Add the selected function to the script. 
-* **Insert. Add the selected function to the script, at the currently selected position.   
+* **Insert.** Add the selected function to the script, at the currently selected position.   
 
 * **Delete.** Delete the selected function from the script.
 * **Up** and **Down**. Move the selected function up or down in the list.
