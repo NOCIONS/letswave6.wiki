@@ -42,7 +42,7 @@
 + [Average](https://github.com/NOCIONS/letswave6/wiki/Average)
 + [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
 + [Math](https://github.com/NOCIONS/letswave6/wiki/Math)
-+ Source analysis (dipole fitting)
++ [Source analysis (dipole fitting)](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting))
 + [Find peaks in waveforms](https://github.com/NOCIONS/letswave6/wiki/Find-peaks-in-waveforms)
 + Global explained variance
 
