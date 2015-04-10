@@ -61,6 +61,25 @@ Several display options can be adjusted using the dropdown title menu:
 
 ***
 
+###Waveforms continuous data multi-viewer
+
+This viewer is designed to view continuous (EEG) data. 
+
+![multiviewer_continuous](multiviewer_continuous.png)
+
+* **Epochs.** Select one or more epochs to display.
+* **Channels.** Select one or more channels to display.
+* **Events.** All events of the dataset are displayed sequentially in the Events listbox. The signal measured after the occurrence of an event can be viewed by selecting that event. The listbox also provides information as to the epoch associated with the event ([E]), and the latency of the event ([X]). 
+* **X-axis.** Define the time interval displayed in the graphs. The Foreperiod defines the time-interval to display before the onset of an event. The Width defines the width of the displayed signal window. The < and > buttons can be used to move backward and forward in the signal. The << and >> buttons can be used to move to the beginning or end of the recording. The actual position in the dataset is defined by the Position field.
+* **Y-axis.** Manually set the Y-axis range, or set the range to Auto Y-axis for automatic adjustment.
+* **Legend.** Display a legend on the graphs.
+* **Events.** Display the events in the graphs.
+* **Reverse Y axis.** 
+
+![multiviewer_continuous2](multiviewer_continuous2.png)
+
+***
+
 ###Maps multi-viewer
 
 This is the default viewer for time-frequency maps. 
