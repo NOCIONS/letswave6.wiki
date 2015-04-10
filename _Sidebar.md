@@ -1,6 +1,7 @@
 + [Home](https://github.com/NOCIONS/letswave6/wiki)
 + [Setup](https://github.com/NOCIONS/letswave6/wiki/Download-and-setup)
 + [Contribute](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers)
++ [Tutorials](https://github.com/NOCIONS/letswave6/wiki/Tutorials)
 
 **User interface**
 + [Main user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface)
