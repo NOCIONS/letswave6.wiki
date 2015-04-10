@@ -60,10 +60,4 @@
 + [Bootstrap test against a reference interval](https://github.com/NOCIONS/letswave6/wiki/Bootstrap-test-against-a-reference-interval)
 
 ## Figures
-+ Waveforms figure creator
-+ Waveforms average figure creator
-+ Maps figure creator
-+ Wave scalp array figure creator
-+ Scalpmap time series figure creator
-+ Scalpmap SS-EP series figure creator
-+ Lissajous figure creator
++ Figure creators. A series of functions to generate publication-quality figures.
