@@ -19,3 +19,9 @@ The easiest way to contribute to the Letswave project is by reporting bugs and i
 ### Fix bugs and improve existing functions
 
 Submit your own bug fixes and improvements to the 'Experimental' branch of the Letswave 6 Github repository ([link](https://github.com/NOCIONS/letswave6/tree/experimental)). You can either edit the files online, or use a Github client ([Windows](https://windows.github.com), [Mac](https://mac.github.com))
+
+***
+
+### Improve the layout of GUIs
+
+Submit your own GUI improvements to the 'Experimental' branch of the Letswave 6 Github repository ([link](https://github.com/NOCIONS/letswave6/tree/experimental)). You can either edit the files online, or use a Github client ([Windows](https://windows.github.com), [Mac](https://mac.github.com))
