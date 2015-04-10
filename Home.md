@@ -4,6 +4,7 @@
 + [Updating the toolbox](https://github.com/NOCIONS/letswave6/wiki/Updating-the-Letswave-toolbox). The Letswave toolbox can be updated directly from the main user interface.
 + [Configuring the toolbox](https://github.com/NOCIONS/letswave6/wiki/Configuring-the-Letswave-toolbox). The Graphical user interfaces can be optimised according to your OS, screen resolution and screen real-estate.
 + [Information for developers](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers). Contribute to the Letswave project.
++ [Tutorials](https://github.com/NOCIONS/letswave6/wiki/Tutorials)
 
 ## Graphical user interface and visualisation tools
 + [Graphical user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface). The Letswave graphical user interface is launched by typing ‘letswave’ in the Matlab command prompt.
