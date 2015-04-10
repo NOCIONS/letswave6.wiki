@@ -1,11 +1,11 @@
-+ Average epochs. Average epochs across trials.
-+ Sliding operation along dimension. Apply a sliding average (or other operation) along a given dimension.
-+ Sliding average across trials. Apply a sliding average across trials (aka.ERP image).
-+ Grand average (weighted). Compute a grand average of the signals contained in multiple datasets.
-+ Linear channel map. Generate a map interpolating the values obtained at different channels along the y dimension. 
-+ Pool channels. Average channels of a dataset.
-+ Weighted channel average (create template). Create a template to compute a weighted channel average. 
-+ Weighted channel average (apply template). Apply a weighted channel average template to one or more datasets. 
++ [Average epochs](https://github.com/NOCIONS/letswave6/wiki/Average#average-epochs). Average epochs across trials.
++ [Sliding operation along dimension](https://github.com/NOCIONS/letswave6/wiki/Average#sliding-operation-along-dimension). Apply a sliding average (or other operation) along a given dimension.
++ [Sliding average across trials](https://github.com/NOCIONS/letswave6/wiki/Average#sliding-average-across-trials). Apply a sliding average across trials (aka.ERP image).
++ [Grand average (weighted)](https://github.com/NOCIONS/letswave6/wiki/Average#grand-average-weighted). Compute a grand average of the signals contained in multiple datasets.
++ [Linear channel map](https://github.com/NOCIONS/letswave6/wiki/Average#linear-channel-map). Generate a map interpolating the values obtained at different channels along the y dimension. 
++ [Pool channels](https://github.com/NOCIONS/letswave6/wiki/Average#pool-channels). Average channels of a dataset.
++ [Weighted channel average (create template)](https://github.com/NOCIONS/letswave6/wiki/Average#weighted-channel-average-create-template). Create a template to compute a weighted channel average. 
++ [Weighted channel average (apply template)](https://github.com/NOCIONS/letswave6/wiki/Average#weighted-channel-average-apply-template). Apply a weighted channel average template to one or more datasets. 
 
 ***
 
