@@ -1,6 +1,8 @@
 DIPFIT can be used to perform dipolar source analysis. 
 See this Fieldtrip [link](http://fieldtrip.fcdonders.nl/tutorial/natmeg/dipolefitting) for details.
 
+![dipfit_example](dipfit_example.png)
+
 Before performing dipole fitting, you must set channel coordinates, set a head model and set MRI data :
 + [Load channel coordinates](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--load-channel-coordinates)
 + [Load head model](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--load-head-model)
