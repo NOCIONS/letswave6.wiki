@@ -1,8 +1,8 @@
-+ Mathematical operations using a constant. Compute simple mathematical operations using one dataset and a constant value.
-+ Mathematical operations using two datasets. Compute simple mathematical operations between two datasets.
-+ Rectify or square signals
-+ Threshold signals
-+ Compute signal derivative
++ [Mathematical operations using a constant](https://github.com/NOCIONS/letswave6/wiki/Math#mathematical-operations-using-a-constant). Compute simple mathematical operations using one dataset and a constant value.
++ [Mathematical operations using two datasets](https://github.com/NOCIONS/letswave6/wiki/Math#mathematical-operations-using-two-datasets). Compute simple mathematical operations between two datasets.
++ [Rectify or square signals](https://github.com/NOCIONS/letswave6/wiki/Math#rectify-or-square-signals)
++ [Threshold signals](https://github.com/NOCIONS/letswave6/wiki/Math#threshold-signals). Apply a threshold criterion to the datasets. 
++ [Compute signal derivative](https://github.com/NOCIONS/letswave6/wiki/Math#compute-signal-derivative)
 
 ***
 
