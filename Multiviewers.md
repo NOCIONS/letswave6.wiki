@@ -11,7 +11,7 @@ A set of multi viewer functions can be used to visualize and compare the data co
 
 This is the default viewer for epochs datasets or averaged waveforms.
 
-[multiviewer](multiviewer.png)
+![multiviewer](multiviewer.png)
 
 * **Datasets.** Select one or more datasets to display.
 * **Epochs.** Select one or more epochs to display.
