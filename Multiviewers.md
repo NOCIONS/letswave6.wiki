@@ -1,9 +1,9 @@
 A set of multi viewer functions can be used to visualize and compare the data contained in one or multiple dataset(s).
 
-+ Waveform multi-viewer
-+ Waveform average multi-viewer
-+ Waveform continuous data multi-viewer
-+ Waveform maps multi-viewer
++ [Waveform multi-viewer](https://github.com/NOCIONS/letswave6/wiki/Multiviewers#waveform-multi-viewer)
++ [Waveform average multi-viewer](https://github.com/NOCIONS/letswave6/wiki/Multiviewers#waveform-average-multi-viewer)
++ [Waveform continuous data multi-viewer](https://github.com/NOCIONS/letswave6/wiki/Multiviewers#waveforms-continuous-data-multi-viewer)
++ [Waveform maps multi-viewer](https://github.com/NOCIONS/letswave6/wiki/Multiviewers#maps-multi-viewer)
 
 ***
 
