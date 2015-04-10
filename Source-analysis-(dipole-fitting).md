@@ -11,7 +11,7 @@ Dipoles can then be fitted to :
 + [Signals at event latencies](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-at-event-latency) (e.g. events marking ERP peaks)
 + [Scalp topographies of Independent Components (ICs)](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-onto-ic-topography)
 
-Fitted dipoles can be viewed using the [View Dipoles]() function.
+Fitted dipoles can be viewed using the [View Dipoles](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--view-dipoles) function.
 
 ***
 
