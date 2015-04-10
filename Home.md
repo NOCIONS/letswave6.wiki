@@ -41,7 +41,7 @@
 ## Post-processing
 + [Average](https://github.com/NOCIONS/letswave6/wiki/Average)
 + [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
-+ Math
++ [Math](https://github.com/NOCIONS/letswave6/wiki/Math)
 + Source analysis (dipole fitting)
 + Find peaks in waveforms
 + Global explained variance
