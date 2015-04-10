@@ -30,5 +30,29 @@ Several display options can be adjusted using the dropdown title menu:
 * **Legend.** A legend can be added to the graphs, displaying the name of the dataset, channel, or epoch.
 * **Set default.** Set the current settings as default. 
 
+***
 
+###Waveform average multi-viewer
 
+***
+
+###Maps multi-viewer
+
+This is the default viewer for time-frequency maps. 
+
+![multiviewer_maps](multiviewer_maps.png)
+
+* **Datasets.** Select one or more datasets to display.
+* **Epochs.** Select one or more epochs to display.
+* **Channels.** Select one or more channels to display.
+* **Display as separate graphs (rows).** Choose what should be displayed in separate graphs (organized as rows). This can be the selected datasets, epochs, or channels.
+* **Display as separate graphs (columns).** Choose what should be displayed in separate graphs (organized as columns). This can be the selected datasets, epochs, or channels.
+* **X-axis** and **Y-axis**. Manually set the X- and Y-axis range, or set the range to **Auto** for automatic adjustment. Because the X- and Y-axis range can also be modified using the zoom and navigation tools of the Graph window, the **U** button can be used to update X- and Y-axis settings using the currently displayed range.
+* **Explore interval.** A X-axis and a Y-axis interval can be defined by editing the lower and upper limits, or by selecting a range in the Graph window. After defining the interval, the **Table** button can be used to generate a table of descriptive statistics of the data within the interval. The **Scalp maps** button can be used to generate 2D scalp maps of the maximum (e.g. event-related synchronization) or minimum (e.g. event-related desynchronization) values in the interval (defined using the Maximum within interval or Minimum within interval dropdown list).  The **Head plots** button can be used to generate a 3D head plot of the signals.
+
+![multiviewer_maps2](multiviewer_maps2.png)
+
+Several display options can be adjusted using the dropdown title menu:
+* **Axes.** A grid can be added onto the 2D maps.
+* **Legend.** A legend can be added to the graphs, displaying the name of the dataset, channel, or epoch.
+* **Set default.** Set the current settings as default. 
