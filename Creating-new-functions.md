@@ -11,6 +11,8 @@ To test your function without tampering with the Letswave toolbox, it is recomme
 
 ### Letswave file format (LW6)
 
+Letswave stores datasets using two files. The **dataset.LW6** file is a header containing all information regarding the dataset (structured Matlab variable). The **dataset.mat** file is a matrix containing the actual data.
+
 ***
 
 ### RLW file
