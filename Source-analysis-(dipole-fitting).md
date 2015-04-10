@@ -2,14 +2,14 @@ DIPFIT can be used to perform dipolar source analysis.
 See this Fieldtrip [link](http://fieldtrip.fcdonders.nl/tutorial/natmeg/dipolefitting) for details.
 
 Before performing dipole fitting, you must set channel coordinates, set a head model and set MRI data :
-+ Load channel coordinates
-+ Load head model
-+ Load MRI data
++ [Load channel coordinates](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--load-channel-coordinates)
++ [Load head model](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--load-head-model)
++ [Load MRI data](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--load-mri-data)
 
 Dipoles can then be fitted to : 
-+ Signals at a given latency
-+ Signals at event latencies (e.g. events marking ERP peaks)
-+ Scalp topographies of Independent Components (ICs)
++ [Signals at a given latency](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-at-a-given-latency)
++ [Signals at event latencies](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-at-event-latency) (e.g. events marking ERP peaks)
++ [Scalp topographies of Independent Components (ICs)](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-onto-ic-topography)
 
 ***
 
