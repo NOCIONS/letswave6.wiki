@@ -44,6 +44,11 @@
 + [Math](https://github.com/NOCIONS/letswave6/wiki/Math)
 + [Source analysis (dipole fitting)](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting))
 + [Find peaks in waveforms](https://github.com/NOCIONS/letswave6/wiki/Find-peaks-in-waveforms)
-+ Global explained variance
++ [Global explained variance](https://github.com/NOCIONS/letswave6/wiki/Find-peaks-in-waveforms)
 
 ## Statistics
++ Compare signals against a constant
++ Compare two datasets 
++ Compare more than two datasets (ANOVA)
++ Compare signal amplitude at event latencies
++ Bootstrap test against a reference interval
