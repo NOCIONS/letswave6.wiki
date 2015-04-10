@@ -11,7 +11,7 @@
 + [History](https://github.com/NOCIONS/letswave6/wiki/Browse-history). Browse the history of a dataset.
 
 ## Scripts
-+ Scripts make it possible to apply a succession of operations to one or more datasets.
++ [Scripts](https://github.com/NOCIONS/letswave6/wiki/Scripts) make it possible to apply a succession of operations to one or more datasets.
 
 ## File 
 + [Import signals](https://github.com/NOCIONS/letswave6/wiki/Import-signals)
