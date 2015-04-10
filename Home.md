@@ -39,7 +39,7 @@
 + [Arrange signals](https://github.com/NOCIONS/letswave6/wiki/Arrange-signals)
 
 ## Post-processing
-+ Average
++ [Average](https://github.com/NOCIONS/letswave6/wiki/Average)
 + [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
 + Math
 + Source analysis (dipole fitting)
