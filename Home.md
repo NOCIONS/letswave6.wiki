@@ -60,4 +60,4 @@
 + [Bootstrap test against a reference interval](https://github.com/NOCIONS/letswave6/wiki/Bootstrap-test-against-a-reference-interval)
 
 ## Figures
-+ Figure creators. A series of functions to generate publication-quality figures.
++ [Figure creators](https://github.com/NOCIONS/letswave6/wiki/Figure-creators). A series of functions to generate publication-quality figures.
