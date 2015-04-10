@@ -27,6 +27,22 @@ Generate figures with waveform averages.
 
 ***
 
+###Maps figure creator
+
+Generate figures with 2D maps (e.g. time-frequency maps).
+
+![maps_figure](maps_figure.png)
+
+***
+
+###Lissajous plots 
+
+Generate Lissajous plots and compute correlation and cross-correlation analyses.
+
+![lissajous_figure](lissajous_figure.png)
+
+***
+
 ###Scalmap time series figure creator
 
 Generate scalp maps within a range of latencies.
@@ -40,3 +56,11 @@ Generate scalp maps within a range of latencies.
 Generate scalp maps at SS-EP frequencies and their harmonics.
 
 ![scalpmap_SSEP_series_figure](scalpmap_SSEP_series_figure.png)
+
+***
+
+###Waveform 2D scalp array figure creator
+
+Generate a plot of waveforms arranged in a 2D scalp array according to electrode coordinates.
+
+![waveforms_scalparray_figure](waveforms_scalparray_figure.png)
