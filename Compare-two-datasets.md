@@ -1,6 +1,6 @@
 These functions will perform a point-by-point comparison of two datasets : 
-+ Compare two datasets (t-test)
-+ Compare two datasets (non parametric)
++ [Compare two datasets (t-test)](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets#compare-two-datasets-t-test)
++ [Compare two datasets (non parametric)](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets#compare-two-datasets-non-parametric)
 
 ***
 
@@ -17,7 +17,7 @@ To use this function, you must create two merged datasets, where each epoch corr
 * **Reference dataset.** Choose one reference dataset, to which the other dataset(s) should be compared.
 * **Alpha level.** The minimum p-value to consider the result of the statistical test as “significant”.
 
-* **Clustersize-based permutation testing.** Follow this link for details.
+* **Clustersize-based permutation testing.** Follow this [link](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets#clustersize-based-permutation-testing) for details.
 
 ***
 
@@ -33,7 +33,8 @@ To use this function, you must create two merged datasets, where each epoch corr
 * Select whether you want to perform a **two-tailed** test, a **right-tailed** test, or a **left-tailed** test.
 * **Reference dataset.** Choose one reference dataset, to which the other dataset(s) should be compared.
 * **Alpha level.** The minimum p-value to consider the result of the statistical test as “significant”.
-* **Clustersize-based permutation testing.** Follow this link for details.
+
+* **Clustersize-based permutation testing.** Follow this [link](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets#clustersize-based-permutation-testing) for details.
 
 ***
 ###Clustersize based permutation testing
@@ -49,5 +50,4 @@ Several methods are proposed to define the threshold distinguishing between “s
 * **Standard deviation of maximum cluster sum.** The threshold is defined as a z-score using the mean and standard deviation of the distribution of the most significant cluster obtained for each permutation testing (e.g. Z>2).
 * **Percentile of mean cluster sum.** The threshold is defined as a percentile using the distribution z of the distribution of all significant clusters obtained using permutation testing (e.g. >95%; this is equivalent to setting the cluster threshold to p <0.05). 
 * **Percentile of mean cluster sum.** The threshold is defined as a percentile using the distribution z of the distribution of the most significant cluster obtained for each permutation testing (e.g. >95%; this is equivalent to setting the cluster threshold to p <0.05). 
-
 
