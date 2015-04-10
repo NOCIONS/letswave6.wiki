@@ -23,7 +23,7 @@ Generate figures with waveforms.
 
 Generate figures with waveform averages.
 
-![waveform_average_figure](waveform_average_figure)
+![waveform_average_figure](waveform_average_figure.png)
 
 ***
 
