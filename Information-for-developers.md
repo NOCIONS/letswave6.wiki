@@ -5,8 +5,8 @@ There are several ways to contribute to the project :
 + Fix bugs and improve existing functions
 + Improve the layout of GUIs
 + Add new functions
-+ Improve the wiki
-+ Write tutorials
++ [Improve the wiki](https://github.com/NOCIONS/letswave6/wiki)
++ [Write tutorials](https://github.com/NOCIONS/letswave6/wiki)
 
 ***
 
