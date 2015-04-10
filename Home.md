@@ -50,5 +50,5 @@
 + [Compare datasets against a constant](https://github.com/NOCIONS/letswave6/wiki/Compare-datasets-against-a-constant)
 + [Compare two datasets](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets)
 + [Compare more than two datasets (ANOVA)](https://github.com/NOCIONS/letswave6/wiki/Compare-more-than-two-datasets-(ANOVA))
-+ Compare signal amplitude at event latencies
++ [Compare signal amplitude at event latencies](https://github.com/NOCIONS/letswave6/wiki/Compare-signal-amplitude-at-event-latencies)
 + Bootstrap test against a reference interval
