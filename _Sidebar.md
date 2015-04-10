@@ -41,7 +41,7 @@
 + [Resample signals](https://github.com/NOCIONS/letswave6/wiki/Resample-signals)
 + [Arrange signals](https://github.com/NOCIONS/letswave6/wiki/Arrange-signals)
 
-## Post-processing
+**Post-processing**
 + [Average](https://github.com/NOCIONS/letswave6/wiki/Average)
 + [Single-trial analysis](https://github.com/NOCIONS/letswave6/wiki/Single-trial-analysis)
 + [Math](https://github.com/NOCIONS/letswave6/wiki/Math)
@@ -49,12 +49,12 @@
 + [Find peaks in waveforms](https://github.com/NOCIONS/letswave6/wiki/Find-peaks-in-waveforms)
 + [Global explained variance](https://github.com/NOCIONS/letswave6/wiki/Find-peaks-in-waveforms)
 
-## Statistics
+**Statistics**
 + [Compare datasets against a constant](https://github.com/NOCIONS/letswave6/wiki/Compare-datasets-against-a-constant)
 + [Compare two datasets](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets)
 + [Compare more than two datasets (ANOVA)](https://github.com/NOCIONS/letswave6/wiki/Compare-more-than-two-datasets-(ANOVA))
 + [Compare signal amplitude at event latencies](https://github.com/NOCIONS/letswave6/wiki/Compare-signal-amplitude-at-event-latencies)
 + [Bootstrap test against a reference interval](https://github.com/NOCIONS/letswave6/wiki/Bootstrap-test-against-a-reference-interval)
 
-## Figures
+**Figures**
 + [Figure creators](https://github.com/NOCIONS/letswave6/wiki/Figure-creators)
