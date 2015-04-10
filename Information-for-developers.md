@@ -4,7 +4,7 @@ There are several ways to contribute to the project :
 + [Report bugs](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers#report-bugs) 
 + [Fix bugs and improve existing functions](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers#fix-bugs-and-improve-existing-functions)
 + [Improve the layout of GUIs](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers#improve-the-layout-of-guis)
-+ Add new functions
++ [Create new functions](https://github.com/NOCIONS/letswave6/wiki/Creating-new-functions)
 + [Improve the wiki](https://github.com/NOCIONS/letswave6/wiki)
 + [Write tutorials](https://github.com/NOCIONS/letswave6/wiki)
 
