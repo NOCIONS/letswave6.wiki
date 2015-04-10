@@ -11,6 +11,8 @@ Dipoles can then be fitted to :
 + [Signals at event latencies](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-at-event-latency) (e.g. events marking ERP peaks)
 + [Scalp topographies of Independent Components (ICs)](https://github.com/NOCIONS/letswave6/wiki/Source-analysis-(dipole-fitting)#dipfit--fit-dipole-onto-ic-topography)
 
+Fitted dipoles can be viewed using the [View Dipoles]() function.
+
 ***
 
 ###DIPFIT : Load channel coordinates
@@ -88,3 +90,17 @@ Fit dipole(s) onto IC topographies. This requires a dataset with an associated I
 * **Plot IC topography.** Plot the scalp topography of the selected IC.
 * The dipole model can be either a **Single dipole** or **Two symmetrical dipoles** (symmetry in the X, Y or Z dimension), or **Two unconstrained dipoles**. 
 * The dipole fitting involves two steps, a coarse search using a grid, followed by a fine search. The **Gridsearch resolution** defines the resolution of the coarse grid search.
+
+***
+
+###DIPFIT : View dipoles
+
+View dipoles. This requires a dataset with stored dipoles.
+
+![dipfit_view_dipoles](dipfit_view_dipoles.png)
+
+The list of dipoles stored in the dataset is shown in the **Dipole(s)** listbox.
+The **Plot dipoles** button is used to generate a figure with dipoles.
+* **Plot 2D scalp maps with dipoles**. Plots a 2D scalp topography with superimposed dipoles (location and orientation).
+* **Plot 3D glass brain with dipoles**. Plots a 3D glass brain an dipoles (location and orientation). The 3D model can be freely rotated. Initial viewpoints can be _from above_, _from the left side_, _from the right side_, _from the front_, and _from the back_.
+* **Normalize dipole length**. When this option is checked, dipole length is ignored.
