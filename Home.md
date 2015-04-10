@@ -6,6 +6,18 @@
 
 ## Graphical user interface and visualisation tools
 + [Graphical user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface). The Letswave graphical user interface is launched by typing ‘letswave’ in the Matlab command prompt.
++ Waveform multiviewer
++ Map multiviewer
++ Waveform average multiviewer
++ Waveform continuous data multi viewer
++ SEEG data viewer
++ Event viewer
++ ROI data viewer
++ Epochdata viewer
++ History. Browse the history of a dataset.
+
+## Scripts
++ Scripts make it possible to apply a succession of operations to one or more datasets.
 
 ## File 
 + [Import signals](https://github.com/NOCIONS/letswave6/wiki/Import-signals)
@@ -51,4 +63,13 @@
 + [Compare two datasets](https://github.com/NOCIONS/letswave6/wiki/Compare-two-datasets)
 + [Compare more than two datasets (ANOVA)](https://github.com/NOCIONS/letswave6/wiki/Compare-more-than-two-datasets-(ANOVA))
 + [Compare signal amplitude at event latencies](https://github.com/NOCIONS/letswave6/wiki/Compare-signal-amplitude-at-event-latencies)
-+ Bootstrap test against a reference interval
++ [Bootstrap test against a reference interval](https://github.com/NOCIONS/letswave6/wiki/Bootstrap-test-against-a-reference-interval)
+
+## Figures
++ Waveforms figure creator
++ Waveforms average figure creator
++ Maps figure creator
++ Wave scalp array figure creator
++ Scalpmap time series figure creator
++ Scalpmap SS-EP series figure creator
++ Lissajous figure creator
