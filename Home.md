@@ -8,7 +8,7 @@
 + [Graphical user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface). The Letswave graphical user interface is launched by typing ‘letswave’ in the Matlab command prompt.
 + [Multiviewers](https://github.com/NOCIONS/letswave6/wiki/Multiviewers). A set of multi viewer functions can be used to visualize and compare the data contained in one or multiple dataset(s).
 + [Specific viewers](https://github.com/NOCIONS/letswave6/wiki/Specific-viewers). A set of specific visualisation tools.
-+ History. Browse the history of a dataset.
++ [History](https://github.com/NOCIONS/letswave6/wiki/Browse-history). Browse the history of a dataset.
 
 ## Scripts
 + Scripts make it possible to apply a succession of operations to one or more datasets.
