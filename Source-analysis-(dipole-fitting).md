@@ -104,3 +104,5 @@ The **Plot dipoles** button is used to generate a figure with dipoles.
 * **Plot 2D scalp maps with dipoles**. Plots a 2D scalp topography with superimposed dipoles (location and orientation).
 * **Plot 3D glass brain with dipoles**. Plots a 3D glass brain an dipoles (location and orientation). The 3D model can be freely rotated. Initial viewpoints can be _from above_, _from the left side_, _from the right side_, _from the front_, and _from the back_.
 * **Normalize dipole length**. When this option is checked, dipole length is ignored.
+
+![dipfit_view_dipoles_window](dipfit_view_dipoles_window.png)
