@@ -1,4 +1,4 @@
-* Add a new plugin  
+* **Add a new plugin**  
 A plugin to create a new plugin from Matlab functions
 * Assign events from another dataset
 * Average frequency bands of time-frequency data
