@@ -6,6 +6,9 @@
 + [Information for developers](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers). Contribute to the Letswave project.
 + [Tutorials](https://github.com/NOCIONS/letswave6/wiki/Tutorials)
 
+## Plugins
+
+
 ## Graphical user interface and visualisation tools
 + [Graphical user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface). The Letswave graphical user interface is launched by typing ‘letswave’ in the Matlab command prompt.
 + [Multiviewers](https://github.com/NOCIONS/letswave6/wiki/Multiviewers). A set of multi viewer functions can be used to visualize and compare the data contained in one or multiple dataset(s).
