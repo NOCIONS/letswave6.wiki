@@ -7,7 +7,7 @@
 + [Tutorials](https://github.com/NOCIONS/letswave6/wiki/Tutorials)
 
 ## Plugins
-
++ [Third party plugins for Letswave 6](https://github.com/NOCIONS/letswave6/wiki/Plugins)
 
 ## Graphical user interface and visualisation tools
 + [Graphical user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface). The Letswave graphical user interface is launched by typing ‘letswave’ in the Matlab command prompt.
