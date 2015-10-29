@@ -1,4 +1,4 @@
-* [Add a new plugin](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_TF_avg_freq_lines.zip)  
+* [Add a new plugin](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_TF_avg_freq_lines.zip?raw=true)  
 A plugin to create a new plugin from Matlab functions  
 * Assign events from another dataset
 * Average frequency bands of time-frequency data
