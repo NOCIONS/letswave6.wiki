@@ -1,5 +1,5 @@
-* Add a new plugin
-### A plugin to create a new plugin from Matlab functions  
+* Add a new plugin  
+A plugin to create a new plugin from Matlab functions  
 * Assign events from another dataset
 * Average frequency bands of time-frequency data
 * Bootstrap estimation of confidence interval
