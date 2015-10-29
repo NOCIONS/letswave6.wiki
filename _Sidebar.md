@@ -3,6 +3,9 @@
 + [Contribute](https://github.com/NOCIONS/letswave6/wiki/Information-for-developers)
 + [Tutorials](https://github.com/NOCIONS/letswave6/wiki/Tutorials)
 
+**Plugins**
++ [Third party plugins](https://github.com/NOCIONS/letswave6/wiki/Plugins)
+
 **User interface**
 + [Main user interface](https://github.com/NOCIONS/letswave6/wiki/Letswave-6-main-user-interface)
 + [Multiviewers](https://github.com/NOCIONS/letswave6/wiki/Multiviewers)
