@@ -38,14 +38,14 @@ Author : Corentin Jacques
 
 * [Grand average datasets with matching tags](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_conditional_tag_average.zip?raw=true)  
 Compute grand averages of datasets that have matching tags.  
-Author : Corentin Jacques
+Author : Goedele Van Belle
 
 * [Plot envelope of time-frequency data](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_plot_TF_lines.zip?raw=true)  
 Plot the envelope of time-frequency data.  
 Author : Corentin Jacques
 
 * [Plot SSEP values at specified frequencies](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_peak_preview.zip?raw=true)  
-Author : Corentin Jacques
+Author : Goedele Van Belle
 
 * [SEEG multi viewer using CTMRI explorer](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_multiview_SEEG.zip?raw=true)  
 Author : Corentin Jacques
