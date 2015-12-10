@@ -1,6 +1,10 @@
 * [Add a new plugin](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_create_plugin.zip?raw=true)  
 A plugin to create a new plugin from Matlab functions  
 
+* [Spinal multiviewer](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_spinal_multi_viewer.zip?raw=true)  
+Spinal multiviewer.
+Author : Gan Huang
+
 * [Assign events from another dataset](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_copy_events.zip?raw=true)  
 Copy the events of a dataset to another dataset
 
