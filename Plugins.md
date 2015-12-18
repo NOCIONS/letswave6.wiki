@@ -5,6 +5,10 @@ A plugin to create a new plugin from Matlab functions
 Spinal multiviewer.
 Author : Gan Huang
 
+* [Time warping (angular correction)](https://github.com/NOCIONS/letswave6_plugins/blob/master/PLUGIN_warping_angular_correction.zip?raw=true)  
+Time warping of EEG signals (angular correction)
+Author : Baptiste Chemin
+
 * [Assign events from another dataset](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_copy_events.zip?raw=true)  
 Copy the events of a dataset to another dataset
 
