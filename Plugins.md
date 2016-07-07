@@ -1,10 +1,6 @@
 * [Add a new plugin](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_create_plugin.zip?raw=true)  
 A plugin to create a new plugin from Matlab functions  
 
-* [Spinal multiviewer](https://github.com/NOCIONS/letswave6_plugins/blob/master/LWPLUGIN_spinal_multi_viewer.zip?raw=true)  
-Spinal multiviewer.
-Author : Gan Huang
-
 * [Time warping (angular correction)](https://github.com/NOCIONS/letswave6_plugins/blob/master/PLUGIN_warping_angular_correction.zip?raw=true)  
 Time warping of EEG signals (angular correction)
 Author : Baptiste Chemin
