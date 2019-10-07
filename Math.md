@@ -6,7 +6,7 @@
 
 ***
 
-###Mathematical operations using a constant
+### Mathematical operations using a constant
 
 Compute simple mathematical operations using one dataset and a constant value.
 
@@ -17,7 +17,7 @@ Compute simple mathematical operations using one dataset and a constant value.
 
 ***
 
-###Mathematical operations using two datasets
+### Mathematical operations using two datasets
 
 Compute simple mathematical operations between two datasets.
 
@@ -31,7 +31,7 @@ Compute simple mathematical operations between two datasets.
 
 ***
 
-###Rectify or square signals
+### Rectify or square signals
 
 Rectify or square signals.
 
@@ -41,7 +41,7 @@ Rectify or square signals.
 
 ***
 
-###Threshold signals
+### Threshold signals
 
 Threshold signals. Apply a threshold criterion to the datasets. This will output a binary dataset, where 0 defines sample positions which did not satisfy the threshold criterion, and 1 defines sample positions which satisfy the threshold criterion.
 
@@ -53,7 +53,7 @@ This binary dataset can then be used as a mask using the function [Mathematical 
 * **Threshold criterion.** The threshold criterion. In this example, sample values <0.3 will satisfy the threshold criterion (1), and sample values ≥0.3 will not satisfy the threshold criterion (0).
 * **Consecutivity threshold.** It is possible to consider samples as satisfying the threshold criterion if and only if these samples are surrounded by a number of samples also satisfying the threshold criterion. In this examples, samples will be considered as satisfying the threshold criterion if and only if they are surrounded by at least 10 samples also satisfying the threshold criterion.
 
-###Compute signal derivative
+### Compute signal derivative
 
 Compute the signal derivative. The derivative is computed by subtracting from each sample of the dataset the value measured at the preceding sample of the dataset (yi=yi-yi-1).
 
